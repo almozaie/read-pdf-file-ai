@@ -1,5 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  output: 'standalone',
   experimental: {
     // pdf-parse uses Node.js built-ins; keep it server-side only
     serverComponentsExternalPackages: ['pdf-parse'],
